@@ -1,0 +1,7 @@
+* Sử dụng git flow khi làm việc với git. Tìm hiểu thêm về git flow tại đây: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+* Lưu ý, bạn hoàn toàn có thể tự tạo branch thủ công theo git flow, hoặc cài đặt git-flow để tăng tốc. Xem link bên trên ở phần `Getting Started` để biết thêm cách cài đặt.
+* Khi đặt tên branch, nên dùng số thứ tự issue làm prefix. Ví dụ, `feature/123-doing-something`, trong đó `123` là số mã của GitHub issue. Để lấy mã issue bạn vào phần Issue trong GitHub, con số có dấu `#` bên cạnh title chính là nó. Nó cũng được dùng trong url tới issue, ví dụ `https://github.com/rete-academy/dashboard/issues/123`
+* Trước khi bắt tay làm việc, nên thông báo trong Slack channel rằng bạn sẽ làm việc ở issue đó. Nếu bạn có quyền trong team, hãy tự gán tên mình vào chỗ `Assignees` để mọi người trong team biết.
+* Sau khi làm xong, tạo pull request tới branch `develop` (ngoại trừ hotfix là có quyền merge tới master )
+* Khi tạo request, nên ghi ngắn gọn bạn thay đổi/thêm/bớt gì trong code. Nếu sự thay đổi lớn về User Interface, nên có hình screenshot preview / hoặc video/gif  để mọi người dễ hình dung.
+* Cần ít nhất 02 thumbs up để có thể merge. (Thời điểm ban đầu ít phức tạp thì 01 thumb up là được, khi team lớn hơn 5 người code thì chúng ta sẽ cần 02)
